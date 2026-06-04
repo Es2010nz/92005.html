@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+<title>Kaitiaki Zero</title> 
+<style> 
+body { 
+    background-image: url('screenshot 2026-05-22 085729.png'); 
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    background-size: cover; 
+    margin: 0; 
+    padding: 40px 20px; 
+    font-family: Arial, sans-serif; 
+    color: #ffffff; 
+} 
+.logo { 
+    position: fixed; 
+    top: 20px; 
+    left: 20px; 
+    width: 120px; 
+} 
+h1 { 
+    text-align: center; 
+    margin-top: 40px; 
+    margin-bottom: 10px; 
+} 
+h2 { 
+    text-align: center; 
+    margin-top: 0; 
+    margin-bottom: 40px; 
+} 
+.image-section { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 30px; 
+    margin: 30px auto; 
+    max-width: 800px; 
+} 
+
+.image-display-box img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: contain; 
+} 
+
+.button-column { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+} 
+
+.btn { 
+    padding: 16px 32px;       
+    border: none; 
+    border-radius: 6px;       
+    font-size: 18px;          
+    font-weight: bold;
+    cursor: pointer; 
+    text-decoration: none; 
+    transition: background 0.3s; 
+    width: 220px;             
+    text-align: center; 
+} 
+
+.btn:hover { 
+    background-color: #008c4a;  
+    color: white; 
+}
+
+.video-container { 
+    position: relative; 
+    padding-bottom: 56.25%; 
+    height: 0; 
+    overflow: hidden; 
+    max-width: 1400px; 
+    margin: 40px auto; 
+    border-radius: 8px; 
+    box-shadow: 0px 4px 15px rgba(46, 102, 32, 0.5); 
+} 
+
+.video-container iframe { 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    border: 0; 
+} 
+</style> 
+</head> 
+<body> 
+
+<img src="Designer.png" class="logo" alt="Predator Free NZ Logo"> 
+
+<h1>"Kaitiaki Zero"</h1> 
+<h2>Eliminating predators, restoring balance.</h2> 
+
+<div class="image-section"> 
+    
+    <div class="image-display-box">
+        <img id="dynamic-image" src="Screenshot 2026-05-22 090228.png" alt="First Image">
+    </div>
+    
+    <div class="button-column">
+        <button class="btn" onclick="showImage('Screenshot 2026-05-22 090228.png', 'First Image Description')">Stoat killing Tui</button>
+        <button class="btn" onclick="showImage('Screenshot 2026-05-29 092302.png', 'Second Image Description')">three big predetors</button>
+        <button class="btn" onclick="showImage('Screenshot 2026-05-29 092551.png', 'Third Image Description')">Rat in Rat trap</button>
+    </div>
+
+</div>
+
+<script> 
+function showImage(imageSrc, altText) { 
+    var imgElement = document.getElementById('dynamic-image'); 
+    imgElement.src = imageSrc; 
+    imgElement.alt = altText; 
+} 
+</script> 
+
+<div class="image-block" style="text-align: center; margin: 20px 0;"> 
+    <img src="Screenshot 2026-05-22 090937.png" alt="Survey Graph"> 
+</div> 
+
+<p style="text-align: center; word-wrap: break-word;">
+-------------------------------------------------------------.--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+</p> 
+
+<div class="video-container"> 
+    <iframe title="vimeo-player" src="https://player.vimeo.com/video/465168294?h=974f1c53df" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" allowfullscreen></iframe>
+</div> 
+
+<p>------------------------</p> 
+<div style="text-align:center; margin-top:40px;">
+    <a href="predatorfree-indepth.html" 
+       class="btn" 
+       style="background:#008c4a;">
+        Learn More (In‑Depth Page)
+    </a>
+</div>
+
+</div>
+
+<p>------------------------</p> 
+
+</body> 
+</html>
