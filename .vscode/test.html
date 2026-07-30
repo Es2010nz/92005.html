@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8">
+    <title>Kaitiaki Zero</title> 
+    <style> 
+    
+
+        body { 
+            background-image: url('Background.png'); 
+            background-repeat: no-repeat; 
+            background-attachment: fixed; 
+            background-size: cover; 
+            margin: 0; 
+            padding: 40px 20px; 
+            font-family: Arial, sans-serif; 
+            color: #ffffff; 
+            color: #ffffff;
+        }  
+        /* Header */
+        header {
+            padding: 40px;
+            text-align: center;
+            background: #422a61;
+            color: white;    
+            margin-bottom: 20px;
+        } 
+
+      
+        .header-btn {
+           position: absolute;
+           top: 40px;        
+           right: 20px;      
+           width: auto;      
+           padding: 10px 20px; 
+           background-color: rgba(255, 255, 255, 0.2); 
+        }
+
+        .logo { 
+            position: fixed; 
+            top: 20px; 
+            left: 20px; 
+            width: 120px; 
+            z-index: 1000; 
+        } 
+
+     
+        .main-heading-group {
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        h1 { 
+            text-align: left; 
+            margin: 0 0 10px 0; 
+            font-size: 32px;
+        } 
+
+        h2 { 
+            text-align: left; 
+            margin: 0; 
+            margin: 0 0 20px 0; 
+            font-size: 18px;
+            color: #e0e0e0;
+            font-weight: normal;
+        } 
+
+        .intro-text {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+       
+        .image-section { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: stretch; 
+            gap: 30px; 
+            margin: 30px auto; 
+            max-width: 1100px; 
+        } 
+
+        
+        .button-column { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 15px; 
+        } 
+
+    
+        .btn { 
+            padding: 16px 32px;       
+            border: none; 
+            border-radius: 6px;       
+            font-size: 18px;          
+            font-weight: bold;
+            cursor: pointer; 
+            text-decoration: none; 
+            transition: background 0.3s; 
+            width: 220px;             
+            text-align: center; 
+            color: #ffffff; 
+            background-color: transparent; 
+        } 
+
+    
+
+        .btn:hover { 
+            background-color: #008c4a;  
+            color: white; 
+        }
+
+       
+        .button-column .btn {
+            background-color: rgba(255, 255, 255, 0.15); 
+            color: #ffffff;
+        }
+        .button-column .btn:hover {
+            background-color: #008c4a;
+        }
+
+        .image-display-box {
+            flex: 1.3;              
+            flex: 1.3;              
+            max-width: 520px;
+            height: 380px;            
+            height: 380px;           
+            border: 2px solid #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.2);
+        }
+
+
+
+        .image-display-box img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+        } 
+
+        .wireframe-text-sidebar {
+            flex: 1;
+            max-width: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; 
+            justify-content: flex-start; 
+            gap: 20px;
+        }
+
+        .text-block h3 {
+            margin: 0 0 8px 0;
+            font-size: 20px;
+            color: #ffffff;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3); 
+            padding-bottom: 4px;
+        }
+
+        .text-block p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #e0e0e0;
+        }
+
+ 
+        .image-block { 
+            max-width: 1100px; 
+            margin: 40px auto; 
+            border: 2px solid #ffffff;
+            border-radius: 4px;
+        } 
+
+        .image-block img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        
+        .body-description {
+            max-width: 1100px;
+            margin: 20px auto;
+            font-size: 15px;
+            line-height: 1.7;
+            color: #ffffff;
+        }
+
+
+        .video-container { 
+            max-width: 1100px; 
+            margin: 40px auto; 
+            border: 2px solid #ffffff;
+            aspect-ratio: 16 / 9; 
+            border-radius: 4px;
+            overflow: hidden;
+        } 
+
+        .video-container iframe { 
+            width: 100%; 
+            height: 100%; 
+            border: 0; 
+        } 
+        
+        .paragraph-next {
+            max-width: 1100px;
+            margin: 20px auto;
+            font-size: 15px;
+            line-height: 1.7;
+            color: #ffffff;
+        }
+
+        .footer-action {
+            text-align: center; 
+            margin: 40px 0;
+        }
+    </style> 
+</head> 
+<body> 
+
+
+    <img src="Logo.png" class="logo" alt="Predator Free NZ Logo"> 
+
+
+    <!-- Header -->
+<header>
+    <h1>First page explanation</h1>
+    <p>This first page will go over why and how New Zealand's endemic species are affected by introduced predators</p>
+
+    <div class="btn header-btn">
+        <a href="predatorfree-indepth.html" class="btn" style="background:#008c4a;">Learn More (Pg 2) </a>
+        
+</header>
+
+    <!-- Header Section -->
+    <div class="main-heading-group">
+        <h1>"Kaitiaki Zero"</h1> 
+        <h2>Eliminating predators, restoring balance.</h2> 
+        <h3>Predator Free New Zealand is a nationwide mission to remove three major introduced predators — rats, stoats, and possums — by 2050. These predators threaten Aotearoa’s unique wildlife, killing millions of native birds, insects, and lizards every year. The goal is simple: restore the natural balance so species like kiwi, kākā, and kererū can thrive again. 
+            At the heart of this movement is kaitiakitanga — the Māori principle of guardianship and caring for the environment. Predator Free NZ reflects this value by encouraging communities, iwi, landowners, and volunteers to work together to protect the whenua and the taonga species that live on it. Thousands of people across the country run backyard traps, support local reserves, and help rebuild healthy ecosystems, we at Katiaki Zero want to help with this goal.</h3>
+            </div>
+
+    <div class="image-section"> 
+
+        <div class="button-column">
+            <button class="btn" onclick="showImage('Stoat and tui.png', 'First Image Description')">Stoat killing Tui</button>
+            <button class="btn" onclick="showImage('Ferret.png', 'Second Image Description')">Ferret</button>
+            <button class="btn" onclick="showImage('Weasal.png', 'Third Image Description')">Weasal</button>
+            <button class="btn" onclick="showImage('possum.png', 'Fourth Image Description')">Possum</button>
+            <button class="btn" onclick="showImage('Rat trap.png', 'fifth Image Description')">Rat</button>
+            <button class="btn" onclick="showImage('Wild cat.png', 'sixth Image Description')">Wild cat</button>
+            <button class="btn" onclick="showImage('Wild dog.png', 'seventh Image Description')">Wild dog</button>
+            <button class="btn" onclick="showImage('Hedgehog.png', 'eighth Image Description')">Hedgehog</button>
+
+        </div>
+
+       
+        <div class="image-display-box">
+            <img id="dynamic-image" src="Stoat and tui.png" alt="First Image">
+        </div>
+
+    
+        <div class="wireframe-text-sidebar">
+            <div class="text-block">
+              
+                <h5 id="Mustelids">Stoat Ferret Weasel Threat</h5>
+                <p id="sidebar-desc">"Stoats" are agile hunters threatening native tree-dwelling birds. "Ferrets" have the world's largest feral population here and can easily kill adult kiwis. "Weasels" are small, rare, and dangerous mustelids that devour birds and reptiles while bypassing larger traps.</p>
+            </div> 
+                <h5 id="Others">Others</h5>
+                <p id="sidebar-desc">"Possums" strip forest canopies bare and devour millions of native eggs and chicks annually. "Rats" have wiped out a quarter of native bird species, with climbing ship rats raiding nests. "Wild cats" are apex predators that have driven 14 native bird species to extinction. "Wild dogs" form roaming packs that cause catastrophic damage by killing flightless adult kiwis. "Hedgehogs" are underrated threats that feast heavily on native wētā, rare lizards, and shorebird eggs.</p>
+        
+            </div>
+        </div>
+ 
+    <div class="image-block"> 
+        <img src="Graph 1.png" alt="Survey Graph"> 
+    </div> 
+
+    <!-- Content Narrative text -->
+    <p class="body-description">
+        The graph shows that rats and possums are the most common pests found near local homes, leading many residents to trap them. Even though dangerous predators like stoats and ferrets are rarely seen in backyards, volunteers still spend a lot of time trapping them in the wider community. This hands-on help from New Zealanders is critical because these introduced pests kill millions of native birds, lizards, and insects every year. Since our unique wildlife evolved without land mammals, they have no natural defenses. Backyard trapping by everyday citizens creates safe zones that official conservation teams cannot reach alone, saving local species from extinction.
+    </p> 
+
+    <!-- Bottom Section: Video Player Component Frame -->
+    <div class="video-container"> 
+      
+    </div> 
+
+    <p class="paragraph-next ">
+        Ready to dive deeper? Explore how Predator Free NZ works, the science behind pest control, and how you can get involved on our Next Page: Predator Free NZ In‑Depth. 
+    </p> 
+    <!-- Lower Level Call To Action navigation link (Keeps its original inline background color) -->
+    <div class="footer-action">
+        <a href="predatorfree-indepth.html" class="btn" style="background:#008c4a;">Learn More (In‑Depth Page)</a>
+       
+    <!-- Image script logic function triggers -->
+    <script> 
+    function showImage(imageSrc, altText) { 
+        var imgElement = document.getElementById('dynamic-image'); 
+        imgElement.src = imageSrc; 
+        imgElement.alt = altText; 
+    } 
+    </script> 
+
+</body> 
+</html>
